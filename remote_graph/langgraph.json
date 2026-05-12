@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "weather_agent": "./weather_agent.py:graph"
+  },
+  "env": "../.env",
+  "python_version": "3.13"
+}

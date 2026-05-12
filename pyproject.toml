@@ -1,0 +1,14 @@
+[project]
+name = "deepagent-remote-subagent"
+version = "0.1.0"
+description = "POC: Deep Agent with a LangGraph RemoteGraph as a subagent."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "deepagents>=0.5.3",
+    "langgraph>=1.0.0",
+    "langgraph-sdk>=0.1.70",
+    "langchain[anthropic]>=1.0.0",
+    "langsmith>=0.8.3",
+    "python-dotenv>=1.0.0",
+]
